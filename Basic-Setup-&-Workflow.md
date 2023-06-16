@@ -81,7 +81,7 @@ function tick(dt)
         -- Example of moving a bone
         LnLSetTransformation(Tool, 'stock.break', Transform(Vec(), QuatEuler(-130 * math.sin(GetTime()))))
 
-        -- Always call this on LnL Tools.
+        -- Always call this on LnL Tools, even if not applying any bone transformations, this is what will actually create the shapes.
         LnLApplyRig(Tool)
     end
 end
