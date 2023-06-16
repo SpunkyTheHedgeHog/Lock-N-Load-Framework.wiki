@@ -1,4 +1,31 @@
 # XML Setup
+
+As an example of what a correctly structured file might look like:
+```xml
+<prefab version="1.4.0">
+	<group name="instance=MOD/xml/tool.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<body tags="id=stock">
+			<vox pos="-0.025 -0.325 0.225" file="MOD/assets/tool.vox" object="stock" scale="0.5"/>
+		</body>
+		<body tags="id=stock.lever" pos="0.0 0.0 -0.25">
+			<vox pos="-0.025 -0.125 0.175" file="MOD/assets/tool.vox" object="lever" scale="0.5"/>
+		</body>
+		<body tags="id=stock.clip" pos="0.05 0.1 -0.325" rot="0.0 0.0 10.0">
+			<vox pos="0.175 -0.025 0.0" file="MOD/assets/tool.vox" object="clip" scale="0.5"/>
+		</body>
+		<body tags="id=stock.break" pos="0.0 0.0 -0.35" rot="0.0 0.0 0.0">
+			<vox pos="-0.025 -0.025 -0.625" file="MOD/assets/tool.vox" object="break" scale="0.5"/>
+			<vox pos="-0.01825 0.14625 -1.2" rot="40.0 0.0 0.0" file="MOD/assets/tool.vox" object="sight" scale="0.375"/>
+			<vox pos="-0.01825 0.14625 -0.15" rot="40.0 0.0 0.0" file="MOD/assets/tool.vox" object="sight" scale="0.375"/>
+		</body>
+		<body tags="id=stock.break.pump" pos="0.0 0.0 -1.15">
+			<vox pos="0.0 -0.075 0.0" file="MOD/assets/tool.vox" object="pump" scale="0.5"/>
+		</body>
+		<location tags="id=stock.break.nozzle" pos="0.0 0.1 -1.65"/>
+		<location tags="id=stock.break.eject" pos="0.0 0.1 -0.35"/>
+	</group>
+</prefab>
+```
 # Code Setup
 Pickup a copy of the **Lock N Load Framework** and the **[Automatic Framework](https://github.com/SpunkyTheHedgeHog/Automatic-Framework)**
 
