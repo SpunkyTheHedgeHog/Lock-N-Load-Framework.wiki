@@ -15,6 +15,8 @@ end
 
 function tick(dt)
     if LnLSelected(Tool) then
+        -- All your tool things here
+
         LnLApplyRig(Tool)
     end
 end
