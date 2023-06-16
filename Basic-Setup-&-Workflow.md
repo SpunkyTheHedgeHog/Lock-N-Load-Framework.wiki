@@ -53,6 +53,8 @@ When the Lnl Framework reads this, it interprets it as an armature following thi
     └── shape
 ```
 
+The rough idea is that each bone's transform will also be applied to the bones it is connected to. Shapes also move with the bones that they are under. Anything that isn't a body, such as a location, will be interpreted as a bone, but only bones can have shapes.
+
 # Code Setup
 Pickup a copy of the **Lock N Load Framework** and the **[Automatic Framework](https://github.com/SpunkyTheHedgeHog/Automatic-Framework)**
 
