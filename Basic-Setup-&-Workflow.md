@@ -73,8 +73,13 @@ end
 
 function tick(dt)
     if LnLSelected(Tool) then
-        -- All your tool things here
+        -- Example of how to get the location of a bone
+        local nozzle_t = LnLGetBoneWorldTransform(Tool, 'stock.break.nozzle')
 
+        -- Example of moving a bone
+        LnLSetTransformation(Tool, 'stock.break', Transform(Vec(), QuatEuler(-130 * math.sin(GetTime()))))
+
+        -- Always call this on LnL Tools.
         LnLApplyRig(Tool)
     end
 end
