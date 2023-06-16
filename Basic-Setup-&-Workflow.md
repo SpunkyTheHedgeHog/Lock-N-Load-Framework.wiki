@@ -1,6 +1,8 @@
 # XML Setup
 # Code Setup
 Pickup a copy of the **Lock N Load Framework** and the **[Automatic Framework](https://github.com/SpunkyTheHedgeHog/Automatic-Framework)**
+
+Put this stuff in `main.lua` or if you are a psychopath... *somewhere else*
 ```lua
 --[[
 #include path_to/Automatic.lua
