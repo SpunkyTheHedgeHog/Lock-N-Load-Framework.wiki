@@ -1,8 +1,7 @@
 # XML Setup
 
 As an example of what a correctly structured file might look like:
-
-
+![image](https://github.com/SpunkyTheHedgeHog/Lock-N-Load-Framework/assets/70984570/ced89c91-b1e9-411c-bba6-3f8c7798f48b)
 <details>
   <summary>View Raw XML</summary>
 
