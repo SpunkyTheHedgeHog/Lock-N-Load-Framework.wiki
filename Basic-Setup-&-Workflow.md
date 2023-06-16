@@ -32,7 +32,7 @@ I'd rather show before I tell, so here is some imagery of what a correctly struc
 </details>
 
 When the Lnl Framework reads this, it interprets it as an armature following this structure:
-```
+```Ini
 └── stock (id='stock')
     ├── lever (id='stock.lever')
     │	└── shape
