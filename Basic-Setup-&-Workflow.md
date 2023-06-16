@@ -1,7 +1,10 @@
 # XML Setup
 
 As an example of what a correctly structured file might look like:
-```xml
+<details>
+  <summary>View Raw XML</summary>
+
+  ```xml
 <prefab version="1.4.0">
 	<group name="instance=MOD/xml/tool.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
 		<body tags="id=stock">
@@ -26,6 +29,7 @@ As an example of what a correctly structured file might look like:
 	</group>
 </prefab>
 ```
+</details>
 # Code Setup
 Pickup a copy of the **Lock N Load Framework** and the **[Automatic Framework](https://github.com/SpunkyTheHedgeHog/Automatic-Framework)**
 
