@@ -14,6 +14,8 @@ function init()
 end
 
 function tick(dt)
-    
+    if LnLSelected(Tool) then
+        LnLApplyRig(Tool)
+    end
 end
 ```
