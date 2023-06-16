@@ -3,7 +3,7 @@ The Lock N Load Framework, which usually will be abbreviated to **LnL**, is a si
 It uses an armature like system, where bodies represent bones that can be moved, which also update it's connected bones - hierarchy wise. It also features some other utility functions such as creating physical bodies from shapes - even if they are scaled.
 
 # Every Function
-### `LnLInitializeTool(id, xml, name, group)`
+### ```lua LnLInitializeTool(id, xml, name, group)```
 Registers a Tool, enables it, and returns a table containing some data that will be used in future functions.
 ### `LnLSelected(tool)`
 Returns true if the player is holding the tool, also has a second return value of `GetBool('game.player.canusetool')`
