@@ -55,6 +55,8 @@ When the Lnl Framework reads this, it interprets it as an armature *roughly* fol
 
 The rough idea is that each bone's transform will also be applied to the bones it is connected to. Shapes also move with the bones that they are under. Anything that isn't a body, such as a location, will be interpreted as a bone, but only bones can have shapes.
 
+`.` are used to define which bones are connected together. The bone `stock.break` will first look for the bone `stock` and follow it's transforms first before handling it's own.
+
 # Code Setup
 Pickup a copy of the **Lock N Load Framework** and the **[Automatic Framework](https://github.com/SpunkyTheHedgeHog/Automatic-Framework)**
 
