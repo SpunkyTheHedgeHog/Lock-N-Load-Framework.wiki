@@ -32,6 +32,24 @@ I'd rather show before I tell, so here is some imagery of what a correctly struc
 </details>
 
 When the Lnl Framework reads this, it interprets it as an armature following this structure:
+```
+└── stock (id='stock')
+    ├── lever (id='stock.lever')
+    │	└── shape
+    ├── clip (id='stock.clip')
+    │	└── shape
+    ├── break (id='stock.break')
+    │   ├── pump (id='stock.break.pump')
+    │	│    └── shape
+    │	│
+    │   ├── nozzle (id='stock.break.nozzle')
+    │   ├── eject (id='stock.break.eject')
+    │	│
+    │	├── shape
+    │	├── shape
+    │	└── shape
+    └── shape
+```
 
 # Code Setup
 Pickup a copy of the **Lock N Load Framework** and the **[Automatic Framework](https://github.com/SpunkyTheHedgeHog/Automatic-Framework)**
