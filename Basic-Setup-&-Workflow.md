@@ -1,6 +1,5 @@
 # XML Setup
-
-As an example of what a correctly structured file might look like:
+I'd rather show before I tell, so here is some imagery of what a correctly structured file might look like:
 ![image](https://github.com/SpunkyTheHedgeHog/Lock-N-Load-Framework/assets/70984570/ced89c91-b1e9-411c-bba6-3f8c7798f48b)
 <details>
   <summary>View Raw XML</summary>
@@ -32,6 +31,7 @@ As an example of what a correctly structured file might look like:
 ```
 </details>
 
+When the Lnl Framework reads this, it interprets it as an armature following this structure:
 
 # Code Setup
 Pickup a copy of the **Lock N Load Framework** and the **[Automatic Framework](https://github.com/SpunkyTheHedgeHog/Automatic-Framework)**
