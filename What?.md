@@ -11,3 +11,4 @@ Returns true if the player is holding the tool, also has a second return value o
 Spawns the tool's xml, generates some data in the tool table that will be used when applying the rig. Returns all spawned entities. This function is called in `LnLApplyRig`, so don't worry about it.
 ## `LnLApplyRig(tool, regenerate)`
 Sets up the tool body with the spawned tool xml. This is where all the bone transforms are calculated and applied to the shapes. If the tool's shapes have not been spawned in yet, then it will create them. This must he called when using the tool, otherwise the tool defaults to `sledge.vox`
+## `LnLSetTransformation(tool, id, transformation)`
