@@ -6,7 +6,7 @@ It uses an armature like system, where bodies represent bones that can be moved,
 ### `LnLInitializeTool(id, xml, name, group)`
 Registers a Tool, enables it, and returns a table containing some data that will be used in future functions.
 ### `LnLSelected(tool)`
-Returns true if the player is holding the tool, also has a second return value of `GetBool('game.player.canusetool')`
+Returns true if the player is holding the tool, has a second return value of `GetBool('game.player.canusetool')`, and a third of the id of the currently held tool. Just a quick utility function.
 ### `LnLSpawnTool(tool)`
 Spawns the tool's xml, generates some data in the tool table that will be used when applying the rig. Returns all spawned entities. This function is called in `LnLApplyRig`, so don't worry about it.
 ### `LnLApplyRig(tool, regenerate)`
