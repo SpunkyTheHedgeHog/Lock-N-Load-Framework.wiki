@@ -22,7 +22,7 @@ Returns all the shapes of the tool. this is not identical to `GetBodyShapes(GetT
 ### `LnLGetShapesOfBone(tool, id)`
 Returns just the shapes of a given bone.
 ### `LnLFakeScaledPhysics(shapes, body, transform, density)`
-Duplicates a shape, and creates invisible unscaled shapes for it to act as colliders. Everything is placed under a given body. Returns the collider shapes, and returns the visual shapes.
+Duplicates a shape, and creates invisible unscaled shapes for it to act as colliders. Everything is placed under a given body. Returns the collider shapes, and returns the visual shapes. Any shapes with the tag `ignore_collider` will not have a fake collider shape generated for it, but will still have a visual shape. This can be useful for highly detailed weapons in which generating colliders for smaller parts may ruin the illusion.
 ### `LnLDropTool(disable, can_pickup, density)`
 Creates a physical version of the tool, matching up transforms to make it as seamless as possible. This works with non-LnL tools as well. `disable` and `can_pickup` are optional, but usually you would enable both, making the weapon become unavailable when dropped, and allowing it to be picked back up again. Returns newly created body, the collider shapes, the visual shapes, and the tool id.
 ### `LnLCreateBodyFromBone(Tool, id)`
