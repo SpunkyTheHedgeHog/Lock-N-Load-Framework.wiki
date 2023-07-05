@@ -27,3 +27,5 @@ Duplicates a shape, and creates invisible unscaled shapes for it to act as colli
 Creates a physical version of the tool, matching up transforms to make it as seamless as possible. This works with non-LnL tools as well. `disable` and `can_pickup` are optional, but usually you would enable both, making the weapon become unavailable when dropped, and allowing it to be picked back up again. Returns newly created body, the collider shapes, the visual shapes, and the tool id.
 ### `LnLCreateBodyFromBone(Tool, id)`
 Creates a physical version for a given bone on a tool, matching up transforms to make it as seamless as possible. Does not actually remove the bone from the tool. Returns newly created body, the collider shapes, and returns the visual shapes.
+### `LnLFOVToolTransformOffset(transform, multi)`
+A simple function that takes in what should be the final transform before `SetToolTransform` is applied, and returns a new one that fixes the offset caused by the engine moving the tool transform with the player's fov setting. Also has a multiplier as a second parameter, though usually it should be left at `1` or `-1` for predicting it. 
